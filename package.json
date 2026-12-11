@@ -1,0 +1,23 @@
+{
+  "name": "pluck-agent-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js starter kit for the Pluck ecommerce and TikTok Shop agent APIs.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "bin": { "pluck": "pluck.mjs" },
+  "scripts": {
+    "demo": "node pluck.mjs all",
+    "hook": "node pluck.mjs score-hook \"Stop buying bitter matcha\"",
+    "markdown": "node pluck.mjs url-markdown https://plucklive.com/tools/tiktok-hook-scorer",
+    "intel": "node pluck.mjs domain-intel plucklive.com"
+  },
+  "keywords": [
+    "pluck",
+    "x402",
+    "mcp",
+    "tiktok-shop",
+    "shopify",
+    "ai-agent"
+  ]
+}
